@@ -1,1 +1,6 @@
-# dg
+[shop.html](https://github.com/user-attachments/files/21903617/shop.html)
+[team.html](https://github.com/user-attachments/files/21903618/team.html)[main.js](https://github.com/user-attachments/files/21903623/main.js)
+[style.css](https://github.com/user-attachments/files/21903622/style.css)
+[index.html](https://github.com/user-attachments/files/21903620/index.html)
+[kontakt.html](https://github.com/user-attachments/files/21903619/kontakt.html)
+[main.js](https://github.com/user-attachments/files/21903633/main.js)
